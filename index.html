@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sushi Delight - Menu</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff0f0;
+            color: #333;
+        }
+
+        /* 🟥 HEADER AMÉLIORÉ */
+        header {
+            background: linear-gradient(135deg, #b30000, #e60000);
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+        header p {
+            margin-top: 8px;
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+        .header-line {
+            width: 120px;
+            height: 4px;
+            background: white;
+            border-radius: 50px;
+            margin: 15px auto 0;
+        }
+
+        /* 🔥 NAVIGATION STICKY + ANIMATION */
+        nav {
+            background-color: #8a0000;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(6px);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 8px 15px;
+            background: #b30000;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background: #ffcccc;
+            color: #8a0000;
+        }
+
+        /* 📦 SECTIONS */
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h2 {
+            color: #c40000;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            animation: fadeIn 1s ease;
+        }
+
+        /* 🧊 ANIMATION keyframes */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 🥡 MENU GRID */
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .menu-item:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 12px;
+        }
+        .menu-item h3 {
+            color: #b30000;
+            margin: 10px 0;
+        }
+        .price {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #c40000;
+        }
+
+        /* 📍 MAP */
+        #location iframe {
+            width: 90%;
+            height: 350px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 🟥 FOOTER */
+        footer {
+            background-color: #8a0000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- 🟥 HEADER AMÉLIORÉ UNIQUEMENT -->
+<header>
+    <h1>Sushi Delight</h1>
+    <p>Le meilleur du sushi à Salé</p>
+    <div class="header-line"></div>
+</header>
+
+<!-- 🔗 MENU STICKY -->
+<nav>
+    <a href="#sushis">🥢 Sushis</a>
+    <a href="#soupes">🍜 Soupes</a>
+    <a href="#desserts">🍰 Desserts</a>
+    <a href="#boissons">🥤 Boissons</a>
+    <a href="#location">📍 Localisation</a>
+</nav>
+
+<!-- 🥢 SECTION SUSHIS -->
+<section id="sushis">
+    <h2>🥢 Sushis & Spécialités</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+                <img src="media/i8238-maki-sushi.jpeg" />
+                <h3>Maki-Sushi</h3>
+                <p>Rouleaux de riz avec poisson ou légumes.</p>
+                <p class="price">45 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/sashimi.jpg" />
+                <h3>Sashimi</h3>
+                <p>Tranches fines de poisson cru.</p>
+                <p class="price">65 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=600&q=80" />
+                <h3>Nigiri</h3>
+                <p>Boulettes de riz avec poisson frais.</p>
+                <p class="price">55 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=600&q=80" />
+                <h3>California Rolls</h3>
+                <p>Uramaki croquants au crabe et avocat.</p>
+                <p class="price">70 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/images.jpeg" />
+                <h3>Temaki</h3>
+                <p>Cornets d’algue garnis au choix.</p>
+                <p class="price">50 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/20250114231610-andy-20cooks-20-20gunkanmaki-20sushi-20recipe_ff94c3bf-6304-4b8d-9ab3-bae9fc1be54c.webp" />
+                <h3>Gunkan-Maki</h3>
+                <p>Riz entouré d’algue et garni d’œufs ou saumon.</p>
+                <p class="price">60 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/Futomaki.jpg" alt="image futomaki" />
+                <h3>Futomaki</h3>
+                <p>Gros rouleaux variés très savoureux.</p>
+                <p class="price">55 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/images (1).jpeg" />
+                <h3>Chirashi</h3>
+                <p>Bol de riz avec sashimi colorés.</p>
+                <p class="price">80 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/1370525219-oshi-sushi-orig.jpeg" />
+                <h3>Oshi-Sushi</h3>
+                <p>Sushi pressé typique d’Osaka.</p>
+                <p class="price">75 MAD</p>
+            </div>
+    </div>
+</section>
+
+<!-- 🍜 SECTION SOUPES -->
+<section id="soupes">
+    <h2>🍜 Soupes Japonaises</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+                <img src="media/soupe-miso-1.webp" />
+                <h3>Soupe Miso</h3>
+                <p>Miso, tofu et algues wakame.</p>
+                <p class="price">25 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/light-soy-sauce-ramen-soup-recipe-main-photo.jpg" />
+                <h3>Ramen Light</h3>
+                <p>Bouillon léger avec nouilles.</p>
+                <p class="price">40 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" />
+                <h3>Soupe aux Algues</h3>
+                <p>Bouillon riche en wakame.</p>
+                <p class="price">28 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/tonjiru-thumb23.jpg" />
+                <h3>Tonjiru</h3>
+                <p>Miso, porc et légumes.</p>
+                <p class="price">35 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/Shoyu-Ramen-8308-I.jpg" />
+                <h3>Soupe Shoyu</h3>
+                <p>Bouillon soja & nouilles fines.</p>
+                <p class="price">30 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/samorai.jpeg" />
+                <h3>Samurai Soup</h3>
+                <p>Soupe épicée au poulet.</p>
+                <p class="price">38 MAD</p>
+            </div>
+    </div>
+</section>
+
+<!-- 🍰 SECTION DESSERTS -->
+<section id="desserts">
+    <h2>🍰 Desserts</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+                <img src="media/tiramisu.jpeg" />
+                <h3>Tiramisu</h3>
+                <p>Tiramisu crémeux au choix.</p>
+                <p class="price">35 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/cheesecake-sampler-recipe-FEATURED-IMAGE.jpg" />
+                <h3>Cheesecake</h3>
+                <p>Cheesecake fondant.</p>
+                <p class="price">40 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" />
+                <h3>Mochi Glacé</h3>
+                <p>Glace japonaise enrobée de mochi.</p>
+                <p class="price">30 MAD</p>
+            </div>
+    </div>
+</section>
+
+<!-- 🥤 SECTION BOISSONS -->
+<section id="boissons">
+    <h2>🥤 Boissons</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+                <img src="media/coca-cola-1-1.jpg" />
+                <h3>Coca-Cola</h3>
+                <p>Boisson gazeuse classique.</p>
+                <p class="price">12 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/spriteee.jpeg" />
+                <h3>Sprite</h3>
+                <p>Citron rafraîchissant.</p>
+                <p class="price">12 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/fanta.jpeg" />
+                <h3>Fanta</h3>
+                <p>Orange fruitée.</p>
+                <p class="price">12 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/eau.jpeg" />
+                <h3>Eau Minérale</h3>
+                <p>Bouteille 50cl.</p>
+                <p class="price">8 MAD</p>
+            </div>
+            <div class="menu-item">
+                <img src="media/the.webp" />
+                <h3>Thé marocain </h3>
+                <p>Thé marocain chaud.</p>
+                <p class="price">15 MAD</p>
+            </div>
+    </div>
+</section>
+
+<!-- 📍 LOCALISATION -->
+<section id="location">
+    <h2>📍 Nous Trouver à Salé</h2>
+    <p>Adresse : Rue de l'Océan, Salé, Maroc. Ouvert tous les jours de 11h à 23h.</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3324.123456789012!2d-6.8167!3d33.5333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0b8b8b8b8b8b8b8b8b%3A0x123456789abcdef!2sSale%2C%20Morocco!5e0!3m2!1sen!2sma!4v1234567890123!5m2!1sen!2sma"></iframe>
+</section>
+
+<footer>
+    <p>&copy; 2023 Sushi Delight. Tous droits réservés. Contact : info@sushidelight.ma</p>
+</footer>
+
+</body>
+</html>
